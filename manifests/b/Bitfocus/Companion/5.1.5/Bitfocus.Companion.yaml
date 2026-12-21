@@ -1,8 +1,8 @@
-# Created with YamlCreate.ps1 Dumplings Mod
+# Created using wingetcreate 1.28.1.0
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
 
-PackageIdentifier: Google.Chrome.Canary
-PackageVersion: 162.0.8229.0
+PackageIdentifier: Bitfocus.Companion
+PackageVersion: 5.1.5
 DefaultLocale: en-US
 ManifestType: version
 ManifestVersion: 1.28.0
